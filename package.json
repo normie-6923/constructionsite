@@ -1,0 +1,8 @@
+{
+  "name": "websiteforconstruction",
+  "version": "1.0.0",
+  "description": "Construction company generic website",
+  "dependencies": {
+    "resend": "^3.2.0"
+  }
+}

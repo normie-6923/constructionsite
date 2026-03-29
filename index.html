@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sand & Brick | Premium Construction</title>
+    <meta name="description" content="Sand & Brick - Building your dream home with the best materials, unparalleled quality, and expert craftsmanship.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">Sand & Brick</div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#credibility">Why Us</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero fade-in">
+            <div class="hero-bg">
+                <img src="assets/hero_background.png" alt="Modern Home Exterior" />
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <h1>Building Your <span class="text-highlight">Dream Home</span></h1>
+                <p>We blend minimalist design with supreme durability. Your vision, our expertise.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline ">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Credibility Section -->
+        <section id="credibility" class="credibility fade-in slide-up">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Why Choose Sand & Brick?</h2>
+                    <p>We believe in building structures that last generations, using transparency and precision.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="icon">🏗️</div>
+                        <h3>Best Materials</h3>
+                        <p>We strictly use premium-grade materials, ensuring longevity and durability for every project we undertake.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">✨</div>
+                        <h3>Expert Craftsmanship</h3>
+                        <p>Our team composes of highly skilled professionals who bring minimalist, modern designs to life.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">⏱️</div>
+                        <h3>On-Time Delivery</h3>
+                        <p>We respect your time. Our seamless workflow ensures that your home is delivered exactly when promised.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects fade-in slide-up">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Signature Projects</h2>
+                    <p>A glimpse into our portfolio of minimalist, luxurious homes.</p>
+                </div>
+                <div class="project-grid">
+                    <div class="project-tile">
+                        <img src="assets/project_1.png" alt="Living Room Construction" />
+                        <div class="project-info">
+                            <h3>Modern Living Spaces</h3>
+                        </div>
+                    </div>
+                    <div class="project-tile">
+                        <img src="assets/project_2.png" alt="Modern Home Exterior" />
+                        <div class="project-info">
+                            <h3>Minimalist Facades</h3>
+                        </div>
+                    </div>
+                    <div class="project-tile">
+                        <img src="assets/project_3.png" alt="Kitchen Interior" />
+                        <div class="project-info">
+                            <h3>Functional Kitchens</h3>
+                        </div>
+                    </div>
+                    <div class="project-tile">
+                        <img src="assets/project_4.png" alt="Bedroom Interior" />
+                        <div class="project-info">
+                            <h3>Luxurious Bedrooms</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact fade-in slide-up">
+            <div class="container contact-container">
+                <div class="contact-text">
+                    <h2>Let's Talk <span class="text-highlight">Business</span></h2>
+                    <p>Ready to start building? Fill out the form and our team will get back to you directly via WhatsApp right away!</p>
+                    
+                    <div class="contact-details">
+                        <p><strong>Phone:</strong> +91 81266 05193</p>
+                        <p><strong>Email:</strong> info@sandandbrick.com</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="whatsappForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Your Phone</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label for="details">Project Details</label>
+                            <textarea id="details" name="details" rows="4" required placeholder="Tell us about the home you want to build..."></textarea>
+                        </div>
+                        <button type="submit" id="submitBtn" class="btn btn-submit">Send Details</button>
+                        <p id="formStatus" style="display: none; margin-top: 15px; font-weight: 500; text-align: center; color: var(--text-main); font-size: 0.95rem;"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Sand & Brick. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
